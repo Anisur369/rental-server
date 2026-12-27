@@ -89,7 +89,7 @@ const paymentsCollection = db.collection('payments');
 const contactsCollection = db.collection('contacts');
 const sessionsCollection = db.collection('session');
 
-console.log(usersCollection)
+console.log(equipmentsCollection)
 
 async function connectToMongoDB() {
   try {
