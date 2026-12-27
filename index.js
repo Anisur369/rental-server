@@ -1066,6 +1066,7 @@ app.post('/api/bookings', verifyToken, verifyRenter, async (req, res) => {
   }
 });
 
+
 app.patch(
   '/api/bookings/:id/status',
   verifyToken,
